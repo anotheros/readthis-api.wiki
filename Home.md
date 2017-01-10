@@ -578,21 +578,21 @@ tagid/tagname
  
 
 
-###根据id查询 uri（本站跳转前地址），url（跳转后地址，用于显示）
+###√根据id查询 uri（本站跳转前地址），url（跳转后地址，用于显示）
 
 
 地址|方法|参数|返回值
 ---|---|---|---
-{domain}/2/uri/{summaryid}|get||200{summaryid:”uudi”,url:”zhangziyou.sinaapp.com”;uri:”http://127.0.0.1/ziyoureader/j/1234qwe”}
+{domain}/2/id/{summaryid}|get||200{summaryid:”uudi”,url:”zhangziyou.sinaapp.com”;uri:”http://127.0.0.1/ziyoureader/j/1234qwe”}
  
 
 
-### 根据url（原网站地址的md5）查询 id（数据库主键），uri（本站跳转前短地址），url（跳转后地址，用于显示）
+### √根据url（原网站地址的md5）查询 id（数据库主键），uri（本站跳转前短地址），url（跳转后地址，用于显示）
 
 
 地址|方法|参数|返回值
 ---|---|---|--- 
-{domain}/2/id/{url}|get||{summaryid:”uudi”,url:”zhangziyou.sinaapp.com”;uri:”http://127.0.0.1/ziyoureader/j/1234qwe”}
+{domain}/2/url/{urlMd5}|get|url的md5|{summaryid:”uudi”,url:”zhangziyou.sinaapp.com”;uri:”http://127.0.0.1/ziyoureader/j/1234qwe”}
  
 
 ---
