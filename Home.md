@@ -7,9 +7,9 @@
 ## 目录
 
 
-* [注册](#reg)
-* [摘要](#summary)
-   * [查询摘要](#selectSummary)
+* [√注册](#reg)
+* [√摘要](#summary)
+   * [√查询摘要](#selectSummary)
    * [修改摘要](#updateSummary)
 * [用户](#user)
 * [收藏夹](#collections)
